@@ -10,7 +10,7 @@ Place a `[SoapHeaders]` attribute on your Service Contract (The interface with t
     {
     ...
 
-Place a [SoapHeader] attribute on operation contracts that use SOAP headers. The first parameter is the name of the header. The second is the type that will represent this header. This type must have a [DataContract] attribute on it. The third parameter specifies the direction of this header. Valid values are In, Out, InOut.
+Place a `[SoapHeader]` attribute on operation contracts that use SOAP headers. The first parameter is the name of the header. The second is the type that will represent this header. This type must have a `[DataContract]` attribute on it. The third parameter specifies the direction of this header. Valid values are In, Out, InOut.
 
     [SoapHeader("MyHeader", typeof(Header), Direction = SoapHeaderDirection.In)]
     [OperationContract]
@@ -26,7 +26,6 @@ Example header type:
     } 
 
 To access the header inside WCF calls, use the SoapHeaderHelper class. Accessing an "Input" direction header:
-
 
     Header soapHeader = SoapHeaderHelper<Header>.GetInputHeader("MyHeader"); 
     string value = soapHeader.value; 

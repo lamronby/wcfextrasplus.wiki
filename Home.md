@@ -5,6 +5,6 @@ The repo contains samples for all the extensions. The WSDL extensions are inject
 
 [WSDL Extensions](https://github.com/lamronby/wcfextrasplus/wiki/wsdlextensions)
 
-[XML Comments]
+[XML Comments](https://github.com/lamronby/wcfextrasplus/wiki/xmlcomments)
 
-[SOAP Headers]
+[SOAP Headers](https://github.com/lamronby/wcfextrasplus/wiki/soapheaders)

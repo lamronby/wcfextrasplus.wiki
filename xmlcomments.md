@@ -37,7 +37,7 @@ To generate XML comments from WSDL documentation on the client add the following
       <client>
         <metadata>
           <wsdlImporters>
-            <extension type="WCFExtras.Wsdl.Documentation.XmlCommentsImporter, WCFExtras" />
+            <extension type="WCFExtrasPlus.Wsdl.Documentation.XmlCommentsImporter, WCFExtrasPlus" />
           </wsdlImporters>
         </metadata>
       </client>

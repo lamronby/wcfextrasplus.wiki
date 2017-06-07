@@ -46,7 +46,7 @@ To generate a client proxy that is "aware" of soap headers declared on the serve
       <client>
         <metadata>
           <wsdlImporters>
-            <extension type="WCFExtras.Soap.SoapHeaderImporter, WCFExtras" />
+            <extension type="WCFExtrasPlus.Soap.SoapHeaderImporter, WCFExtrasPlus" />
           </wsdlImporters>
         </metadata>
       </client>

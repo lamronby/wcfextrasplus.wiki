@@ -2,7 +2,7 @@
 
 ## XML Documentation
 
-To include XML comments in the rendered WSDL, the server project build configuration needs to be configured to generation XML documentation. For instructions on how to do this, see here: [Enabling XML Comments File Generation](https://ewsoftware.github.io/XMLCommentsGuide/html/57C91630-95D6-4E3E-AF24-3415CC569AC8.htm#Setup)
+To include XML comments in the rendered WSDL, the server project build configuration needs to be configured to generate XML documentation. For instructions on how to do this, see here: [Enabling XML Comments File Generation](https://ewsoftware.github.io/XMLCommentsGuide/html/57C91630-95D6-4E3E-AF24-3415CC569AC8.htm#Setup)
 
 Once the above has been done, the XML comments file will be generated each time the project is built.
 
